@@ -1,2 +1,24 @@
 /.qodo
+
+# Environment variables and API credentials
 .env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw job data
+data/raw/
+
+# Temporary and intermediate files
+data/processed/*.pkl
+
+# Local system files
+.DS_Store
+Thumbs.db
