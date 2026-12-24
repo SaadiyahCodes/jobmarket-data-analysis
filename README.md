@@ -94,7 +94,7 @@ Whie big data tool experience like Airflow, Databricks and Azure are expected fr
 
 This heatmap provides an overview of both technical and professional skills at a glance, and can be useful for data professionals to strategically mention the relevant skills on their resume. 
 
-![Alt text](outputs/skills-heatmap.png) 
+<img src="outputs/skills-heatmap.png" width="500" height="500">
 
 Using color formatting on a matrix, the table simulates a heatmap. A darker yellow shows higher correlation of a skill with its demand for the given data role.
 
@@ -109,7 +109,7 @@ For e.g.:
 This treemap is a high-level analysis of what categories of technology were mentioned most by employers.  
 **Note:** Categories overlap because a job posting can mention technologies from multiple categories.
 
-![Alt text](outputs/tech-category.png) 
+<img src="outputs/tech-category.png" width="500" height="500">
 
 Below is a reference table to understand how technologies were classified into categories (to keep the analysis consistent, a technology that can span multiple categories is kept in the most relevant one):
 
