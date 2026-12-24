@@ -42,13 +42,17 @@ The analysis covers job postings identified as having a UAE location. Results re
 
 ### Project Workflow
 
-1. Research and evaluate potential job data sources.
-2. Collect UAE job postings through a job data API.
-3. Clean, standardise and deduplicate job records.
-4. Classify postings based on the data career path it belongs to.
-5. Develop a technical and soft skills taxonomy and extract skills from job posting descriptions.
-6. Conduct exploratory data analysis such as skill prevalence, technology demand and differences between data career paths.
-7. Build an interactive dashboard to communicate the findings.
+The project followed a structured data analytics workflow:
+
+1. Collect UAE job postings through job-data APIs.
+2. Explore the collected dataset and assess its completeness and quality.
+3. Clean and standardise job records, including duplicate removal and location validation.
+4. Classify job postings into the four defined career families.
+5. Develop a skill taxonomy and extract skill mentions from job descriptions.
+6. Calculate skill prevalence across the overall dataset and individual career families.
+7. Develop an interactive Power BI dashboard to communicate the findings.
+
+The analysis focused on the frequency of skill mentions across the job postings rather than differentiating between skills mentioned under mandatory requirements and nice-to-haves, to avoid regex complexity.
 
 ### Methodology
 
@@ -145,6 +149,13 @@ Finally, the report covers an overview of job postings collected for each data r
 - Job descriptions may vary in completeness and detail.
 - Skill extraction is based on keyword matching, so context and intended proficiency are not always captured.
 - A skill mention does not necessarily mean it is a mandatory requirement.
+
+### Future Improvements
+
+- Increase the amount of job posting data collected through additional job-title searches, expanded geographic coverage or alternative data sources.
+- Improve skill extraction using NLP to distinguish mandatory requirements from preferred qualifications and general mentions.
+- Expand the skill taxonomy to capture additional tools, emerging technologies and industry-specific skills.
+- Introduce periodic data collection to monitor changes in skill demand over time.
 
 ### Data Sources & Attribution
 
